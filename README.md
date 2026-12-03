@@ -4,6 +4,32 @@ Ghostbusters
 
 https://www.hightstownghostbusters.com/
 
+https://github.com/tspannhw/SnowGhostBreakers
+
+https://www.snowghostbreakers.com/
+
+https://github.com/tspannhw/AIM-Ghosts/
+
+https://medium.com/@tspann/ghosts-are-unstructured-data-i-e31b34c0d9e4
+
+https://medium.com/@tspann/snowghostbreakers-paranormal-data-and-ai-fe6e7b15e433
+
+https://medium.com/@tspann/unstructured-halloween-meetup-in-manhattan-934f69f32e7f
+
+https://github.com/tspannhw/SnowGhostBreakers/blob/main/ghostrun.md
+
+
+https://www.youtube.com/watch?v=mCTScLYKf7I
+
+https://github.com/tspannhw/Ghosts
+
+https://github.com/tspannhw/SNACKAI-CoCo-SpringSnowGhost
+
+
+https://github.com/tspannhw/SNACKAI-CoCo-SnowGhostBreakers-Advanced
+
+
+
 <img width="1769" height="96" alt="h2" src="https://github.com/user-attachments/assets/4493faca-ef7b-4aa9-ade7-9e67254cf8ae" />
 
 
